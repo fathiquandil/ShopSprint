@@ -32,7 +32,7 @@ export interface Item {
 export class ItemService {
 
   // عنوان API الخاص بالمنتجات
-  private apiUrl = 'http://localhost:3000/api/items';
+  private apiUrl = 'https://shop-sprint-backend.vercel.app/api/items';
 
   // استقبال HttpClient لإرسال طلبات للـ Backend
   constructor(private http: HttpClient) {}
