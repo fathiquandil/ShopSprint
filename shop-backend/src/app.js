@@ -1,6 +1,7 @@
 
 const express = require("express");
 const cors = require("cors");
+const connectDB = require("./config/db");
 
 const categoryRoutes = require("./routes/categoryRoutes");
 const itemRoutes = require("./routes/itemRoutes");
@@ -14,6 +15,20 @@ const {
 const app = express();
 
 app.use(cors());
+
+// Connect to MongoDB before handling API requests
+app.use("/api", async (req, res, next) => {
+    try {
+        await connectDB();
+        next();
+    } catch (error) {
+        console.error("Database connection error:", error);
+
+        res.status(503).json({
+            message: "Database connection unavailable"
+        });
+    }
+});
 
 // Stripe Webhook must come before express.json()
 app.post(
