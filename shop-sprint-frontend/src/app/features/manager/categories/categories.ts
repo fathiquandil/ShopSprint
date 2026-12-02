@@ -29,7 +29,7 @@ interface CategoryResponse {
   styleUrl: './categories.css'
 })
 export class Categories {
-  private apiUrl = 'http://localhost:3000/api/categories';
+  private apiUrl = 'https://shop-sprint-backend.vercel.app/api/categories';
 
   categories: Category[] = [];
 
