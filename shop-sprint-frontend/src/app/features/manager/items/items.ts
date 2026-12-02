@@ -47,8 +47,8 @@ interface ItemResponse {
   styleUrl: './items.css'
 })
 export class Items {
-  private itemsApiUrl = 'http://localhost:3000/api/items';
-  private categoriesApiUrl = 'http://localhost:3000/api/categories';
+  private itemsApiUrl = 'https://shop-sprint-backend.vercel.app/api/items';
+  private categoriesApiUrl = 'https://shop-sprint-backend.vercel.app/api/categories';
 
   items: Item[] = [];
   categories: Category[] = [];
