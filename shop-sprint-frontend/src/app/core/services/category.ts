@@ -18,7 +18,7 @@ export interface CategoryItem {
   providedIn: 'root',
 })
 export class Category {
-  private apiUrl = 'http://localhost:3000/api/categories';
+  private apiUrl = 'https://shop-sprint-backend.vercel.app/api/categories';
 
   constructor(private http: HttpClient) {}
 
