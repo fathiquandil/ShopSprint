@@ -55,7 +55,7 @@ export interface VerifyPaymentResponse {
   providedIn: 'root',
 })
 export class Order {
-  private apiUrl = '//shop-sprint-backend.vercel.app/api/orders';
+  private apiUrl = 'https://shop-sprint-backend.vercel.app/api/orders';
 
   constructor(private http: HttpClient) {}
 
