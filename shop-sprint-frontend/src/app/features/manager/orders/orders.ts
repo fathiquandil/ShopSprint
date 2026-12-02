@@ -65,7 +65,7 @@ interface OrderResponse {
   styleUrl: './orders.css'
 })
 export class Orders {
-  private apiUrl = 'http://localhost:3000/api/orders';
+  private apiUrl = 'https://shop-sprint-backend.vercel.app/api/orders';
 
   orders: Order[] = [];
 
