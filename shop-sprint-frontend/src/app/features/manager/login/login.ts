@@ -31,7 +31,7 @@ export class Login {
 
   currentLanguage: Language = 'en';
 
-  private apiUrl = 'https://shop-sprint-backend.vercel.app/api/manager/login'';
+  private apiUrl = 'https://shop-sprint-backend.vercel.app/api/manager/login';
 
   constructor(
     private http: HttpClient,
