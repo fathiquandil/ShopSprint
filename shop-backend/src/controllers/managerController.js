@@ -13,7 +13,11 @@ const loginManager = async (req, res) => {
             });
         }
 
-        const manager = await Manager.findOne({ username });
+       console.log("Login username:", username);
+const manager = await Manager.findOne({ username: username.trim() });
+console.log("Manager found:", !!manager);
+
+
 if (!manager || manager.isActive === false) {
     return res.status(401).json({
         message: "Invalid username or password"
